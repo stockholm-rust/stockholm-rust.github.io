@@ -1,0 +1,8 @@
+[build]
+dist = "docs"
+release = true
+public_url = "/"
+filehash = false
+
+[serve]
+open = false

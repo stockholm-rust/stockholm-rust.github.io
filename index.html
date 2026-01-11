@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stockholm Rust</title>
+    <link data-trunk rel="rust" data-target-name="stockholm_rust_website" data-wasm-opt="0" />
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: #0a0c16;
+        color: #e8ecf4;
+        font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+        overflow: hidden;
+      }
+
+      canvas {
+        width: 100vw;
+        height: 100vh;
+        display: block;
+        outline: none;
+      }
+
+      noscript {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        padding: 8px 12px;
+        background: #1b1f2b;
+        color: #f0f4ff;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="the_canvas_id"></canvas>
+    <noscript>Please enable JavaScript to load the Stockholm Rust site.</noscript>
+
+    <script type="module">
+      import init, { start } from "./stockholm-rust-website.js";
+      init().then(() => start("the_canvas_id"));
+    </script>
+  </body>
+</html>
